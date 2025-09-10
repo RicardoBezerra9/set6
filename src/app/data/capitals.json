@@ -1,0 +1,19 @@
+[
+  { "city": "São Paulo", "state": "SP" },
+  { "city": "Rio de Janeiro", "state": "RJ" },
+  { "city": "Curitiba", "state": "PR" },
+  { "city": "Porto Alegre", "state": "RS" },
+  { "city": "Brasília", "state": "DF" },
+  { "city": "Salvador", "state": "BA" },
+  { "city": "Belo Horizonte", "state": "MG" },
+  { "city": "Guarulhos", "state": "SP" },
+  { "city": "Campinas", "state": "SP" },
+  { "city": "Manaus", "state": "AM" },
+  { "city": "Recife", "state": "PE" },
+  { "city": "Fortaleza", "state": "CE" },
+  { "city": "Goiânia", "state": "GO" },
+  { "city": "Belém", "state": "PA" },
+  { "city": "Natal", "state": "RN" },
+  { "city": "Vitória", "state": "ES" },
+  { "city": "Florianópolis", "state": "SC" }
+]
